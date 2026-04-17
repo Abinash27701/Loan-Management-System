@@ -1,0 +1,106 @@
+body {
+    background: #f4f7fb;
+    color: #1f2937;
+}
+.navbar {
+    background: linear-gradient(135deg, #0c234b 0%, #15457b 100%) !important;
+}
+.navbar-brand {
+    font-size: 1.45rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: #ffffff !important;
+}
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.88);
+}
+.hero-banner {
+    background: linear-gradient(135deg, rgba(21, 69, 123, 0.95), rgba(21, 69, 123, 0.8)), url('https://images.unsplash.com/photo-1517502166878-35c93a0072bb?auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    border-radius: 1.75rem;
+    position: relative;
+}
+.hero-banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(12, 35, 75, 0.45);
+    border-radius: 1.75rem;
+}
+.hero-banner .container {
+    position: relative;
+    z-index: 1;
+}
+.hero-banner h1,
+.hero-banner p,
+.hero-banner .btn {
+    color: #ffffff;
+}
+.hero-card {
+    border-radius: 1.5rem;
+}
+.feature-card {
+    border-radius: 1.5rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+}
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link:focus {
+    color: #ffffff;
+}
+.sidebar-menu {
+    min-height: calc(100vh - 56px);
+    box-shadow: 4px 0 20px rgba(15, 23, 42, 0.08);
+}
+.sidebar .nav-link {
+    border-radius: 0.85rem;
+    padding: 0.9rem 1rem;
+    color: #495057;
+    transition: all 0.2s ease;
+}
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background: #eef7ff;
+    color: #0d6efd;
+}
+.sidebar .badge {
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
+}
+.card {
+    border: 0;
+    border-radius: 1.25rem;
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+}
+.card .card-title {
+    letter-spacing: 0.01em;
+}
+.btn-primary {
+    background-color: #15457b;
+    border-color: #15457b;
+}
+.btn-primary:hover {
+    background-color: #0c234b;
+    border-color: #0c234b;
+}
+.form-control:focus {
+    box-shadow: 0 0 0 0.2rem rgba(21, 69, 123, 0.18);
+}
+.loan-summary {
+    min-height: 100%;
+}
+.table thead th {
+    border-bottom: 2px solid #e9ecef;
+}
+.alert {
+    border-radius: 1rem;
+}
+.footer-text {
+    margin-top: 2rem;
+    text-align: center;
+    color: #6c757d;
+}
